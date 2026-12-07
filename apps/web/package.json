@@ -19,8 +19,8 @@
     },
     "dependencies": {
         "@jubilant-adventure/api-client": "0.1.0",
-        "@reduxjs/toolkit": "*",
-        "@sentry/react": "^11.20.0",
+        "@reduxjs/toolkit": "^2.16.0",
+        "@sentry/react": "^11.23.0",
         "react": "*",
         "react-dom": "*",
         "react-redux": "*",
