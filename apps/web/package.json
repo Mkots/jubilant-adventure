@@ -27,22 +27,22 @@
         "react-router-dom": "^7.18.7"
     },
     "devDependencies": {
-        "@storybook/addon-a11y": "^10.6.7",
-        "@storybook/addon-vitest": "^10.6.7",
-        "@storybook/react-vite": "^10.6.7",
-        "@testing-library/jest-dom": "^7.0.1",
+        "@storybook/addon-a11y": "^11.0.2",
+        "@storybook/addon-vitest": "^11.0.2",
+        "@storybook/react-vite": "^11.0.2",
+        "@testing-library/jest-dom": "^8.0.0",
         "@testing-library/react": "^16.3.3",
-        "@testing-library/user-event": "^14.6.7",
-        "@types/react": "*",
+        "@testing-library/user-event": "^14.6.14",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "*",
-        "@vitejs/plugin-react": "*",
+        "@vitejs/plugin-react": "^6.3.1",
         "@vitest/browser": "^5.1.1",
         "@vitest/browser-playwright": "^5.1.1",
-        "jsdom": "^30.1.0",
+        "jsdom": "^31.0.1",
         "miragejs": "^0.1.48",
-        "msw": "^2.15.0",
+        "msw": "^3.0.8",
         "msw-storybook-addon": "^3.0.3",
-        "storybook": "^10.6.7",
-        "vite": "*"
+        "storybook": "^11.0.2",
+        "vite": "^8.4.1"
     }
 }
